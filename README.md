@@ -1,6 +1,6 @@
 # US case law: The federal bankruptcy courts and bankruptcy appellate panels
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal bankruptcy courts and bankruptcy appellate panels, United States, which global-law reads at `united-states/bankruptcy/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal bankruptcy courts and bankruptcy appellate panels, United States, which global-law reads at `united-states/federal/bankruptcy/caselaw/`.
 
 Every published opinion of the federal bankruptcy courts and bankruptcy appellate panels in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 66,209 decisions from 1891-06-18 to the end of the source (B.R., F. Supp. 2d, F. Supp., F., F. Supp. 3d, F.R.D.).
